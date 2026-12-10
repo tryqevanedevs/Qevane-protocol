@@ -8,7 +8,7 @@ State Capsule v1 construction compatible with Lens's canonical payload digest.
 
 `npm install --ignore-scripts` then `npm test`.
 
-`node src/cli.js examples/observation.json` emits a capsule JSON. Pass a single JSON observation from Indexer via stdin by omitting the filename. This builder supports block observation state only; contract code and dependency witnesses are future work. The bundled example is synthetic; pass `--fixture` when using it: `node src/cli.js --fixture examples/observation.json`.
+`node src/cli.js --fixture examples/observation.json` emits a synthetic capsule JSON. Pass a single JSON observation from Indexer via stdin by omitting the filename. This builder supports block observation state only; contract code and dependency witnesses are future work. The bundled example is synthetic; pass `--fixture` when using it: `node src/cli.js --fixture examples/observation.json`.
 
 Core is a commit-pinned dependency.
 
